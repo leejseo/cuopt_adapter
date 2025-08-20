@@ -4,7 +4,7 @@ A wrapper for robustly integrating PuLP with cuOpt.
 
 Simplifies solving PuLP-formatted linear programs using NVIDIA cuOpt.
 
-Designed to be used as a black-box interface for LP solving.
+Designed to be used as a black-box interface for LP solving regardless of CUDA version, cuOpt version, etc.
 
 Addresses fragility in direct PuLP-cuOpt integration (which exists as of now).
 
